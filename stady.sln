@@ -1,0 +1,61 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Abac", "Abac\Abac.csproj", "{DB004CFC-54DD-65EC-18CE-BB955232EE60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeviceApp", "DeviceApp\DeviceApp.csproj", "{F20BAC24-2FED-F8C3-49F1-7B5B5B9DFE61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Resilience", "Resilience\Resilience.csproj", "{BB9805AD-C99E-9428-A7DB-92A063D30366}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApiSamples", "ApiSamples", "{87989733-2F06-65CC-0ED8-2BF6E8DA7415}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbacDemo", "ApiSamples\AbacDemo\AbacDemo.csproj", "{90E00B0F-7611-DDD4-8773-E94E38779A9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTIngestApi", "ApiSamples\IoTIngestApi\IoTIngestApi.csproj", "{59A08086-DEAF-4F86-37EF-E2AD7040267A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResilienceDemo", "ApiSamples\ResilienceDemo\ResilienceDemo.csproj", "{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB004CFC-54DD-65EC-18CE-BB955232EE60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB004CFC-54DD-65EC-18CE-BB955232EE60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB004CFC-54DD-65EC-18CE-BB955232EE60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB004CFC-54DD-65EC-18CE-BB955232EE60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F20BAC24-2FED-F8C3-49F1-7B5B5B9DFE61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F20BAC24-2FED-F8C3-49F1-7B5B5B9DFE61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F20BAC24-2FED-F8C3-49F1-7B5B5B9DFE61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F20BAC24-2FED-F8C3-49F1-7B5B5B9DFE61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB9805AD-C99E-9428-A7DB-92A063D30366}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB9805AD-C99E-9428-A7DB-92A063D30366}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB9805AD-C99E-9428-A7DB-92A063D30366}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB9805AD-C99E-9428-A7DB-92A063D30366}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90E00B0F-7611-DDD4-8773-E94E38779A9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90E00B0F-7611-DDD4-8773-E94E38779A9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90E00B0F-7611-DDD4-8773-E94E38779A9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90E00B0F-7611-DDD4-8773-E94E38779A9F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59A08086-DEAF-4F86-37EF-E2AD7040267A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A08086-DEAF-4F86-37EF-E2AD7040267A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A08086-DEAF-4F86-37EF-E2AD7040267A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A08086-DEAF-4F86-37EF-E2AD7040267A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{90E00B0F-7611-DDD4-8773-E94E38779A9F} = {87989733-2F06-65CC-0ED8-2BF6E8DA7415}
+		{59A08086-DEAF-4F86-37EF-E2AD7040267A} = {87989733-2F06-65CC-0ED8-2BF6E8DA7415}
+		{37A1A8BD-560F-A832-D5BE-CBA65E93B4E8} = {87989733-2F06-65CC-0ED8-2BF6E8DA7415}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BDAC9FD-F561-4999-A9D2-725D774BEA94}
+	EndGlobalSection
+EndGlobal

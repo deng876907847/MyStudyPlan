@@ -1,0 +1,19 @@
+## Build
+bin/
+obj/
+out/
+*.user
+*.suo
+
+## IDE
+.vscode/
+.vs/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs / Dumps
+*.log
+/tmp/
+dumps/
